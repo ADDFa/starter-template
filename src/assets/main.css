@@ -1,0 +1,86 @@
+@import "tailwindcss";
+@import "./css/_theme.css";
+
+button:hover {
+    @apply cursor-pointer;
+}
+
+/* sidebar */
+.sidebar {
+    @apply transition-all duration-300;
+}
+
+/* sidebar header */
+.sidebar .sidebar-header-title {
+    @apply text-nowrap;
+}
+
+/* sidebar menu */
+.ant-menu-root {
+    @apply bg-inherit;
+}
+
+/* default */
+.ant-menu-item,
+.ant-menu-submenu-title {
+    @apply text-red-700! mb-2!;
+}
+
+/* hover */
+.ant-menu-item.ant-menu-item-active:not(.ant-menu-item-selected),
+.ant-menu-submenu-active
+    .ant-menu-submenu-title:not(.ant-menu-submenu-selected) {
+    @apply bg-red-100!;
+}
+
+/* active */
+.ant-menu-item.ant-menu-item-selected,
+.ant-menu-submenu-selected .ant-menu-submenu-title {
+    @apply bg-red-700 text-white!;
+}
+
+/* sidebar open */
+.sidebar:not(.closed) {
+    @apply fixed inset-0 z-40 md:static;
+}
+
+/*  ------ sidebar closed ------ */
+.sidebar.closed {
+    @apply w-18 px-0.5;
+}
+
+/* sidebar header */
+.sidebar.closed .sidebar-header-title {
+    @apply hidden;
+}
+
+.sidebar.closed .sidebar-logo {
+    @apply ms-0.75;
+}
+
+/* sidebar menu */
+.sidebar.closed .ant-menu-title-content {
+    @apply hidden;
+}
+
+.sidebar.closed [role="menuitem"],
+.sidebar.closed [role="menuitem"] {
+    @apply px-5!;
+}
+
+.sidebar.closed .ant-menu-item-icon {
+    @apply text-xl;
+}
+
+.sidebar.closed .ant-menu-submenu-arrow {
+    @apply hidden!;
+}
+
+/* sidebar toggle */
+.sidebar-toggle-btn {
+    @apply hidden md:inline;
+}
+
+.sidebar.closed .arrow-toggle-btn-icon {
+    @apply rotate-180!;
+}
